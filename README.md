@@ -4,7 +4,7 @@ Query the [DomainKits](https://domainkits.com) domain data API from Node-RED.
 
 This is the official Node-RED node for the DomainKits API, published and maintained by the DomainKits team. DomainKits is built and operated by Lyalpha GmbH, with domain data and infrastructure provided by [ABTdomain](https://abtdomain.com), our domain intelligence and data aggregation platform. This repository is hosted under the ABTdomain GitHub organisation. Learn more about the relationship at [domainkits.com/about](https://domainkits.com/about).
 
-DomainKits is one API with a shared key across every endpoint. One credential in Node-RED covers all of it. Every parameter, response field and current limit is documented in the [API reference](https://domainkits.com/dev/api-docs) and the [OpenAPI spec](https://domainkits.com/dev/openapi.yaml). This README only lists what the nodes cover.
+DomainKits is one API with a shared key across every endpoint. One credential in Node-RED covers all of it. Every parameter, response field and current limit is documented in the [API reference](https://domainkits.com/dev/api-docs) and the [OpenAPI spec](https://domainkits.com/dev/openapi.yaml). This README lists what the nodes cover.
 
 ## Install
 
